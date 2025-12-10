@@ -1,0 +1,5 @@
+{
+  "name": "Middle School AI Tutor",
+  "description": "An AI programming tutor for middle school students designed to encourage self-directed learning using the Gemini API.",
+  "requestFramePermissions": []
+}
